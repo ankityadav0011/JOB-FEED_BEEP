@@ -21,3 +21,7 @@ uvicorn app:app --reload          # http://127.0.0.1:8000/docs
 Build command `pip install -r requirements.txt`, start command `uvicorn app:app --host 0.0.0.0 --port $PORT`.
 
 See `NOTES.md` for what broke and what changed.
+
+https://job-feed-beep.onrender.com/health should show {"status":"ok","jobs_loaded":325}.
+https://job-feed-beep.onrender.com/jobs?city=Pune&q=analyst should show one Data Analyst post in Pune.
+https://job-feed-beep.onrender.com/docs should open the API page
